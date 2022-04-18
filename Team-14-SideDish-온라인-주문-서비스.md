@@ -1,10 +1,10 @@
 ## 🧑🏻‍💻👩🏼‍💻 `Team-14` 멤버(4)
 |  | Nick | github ID | MBTI |
 | --- | --- | --- | --- |
-| BE | Tany | juni8453 |  |
-|  | Sally | sally-ksh |  |
-| FE | 옐로우 | sangbeomheo |  |
-|  | Jamie | mina-gwak |  |
+| BE | Tany | juni8453 | ISTP |
+|  | Sally | sally-ksh | INTJ |
+| FE | 옐로우 | sangbeomheo | INFP |
+|  | Jamie | mina-gwak | ISFJ |
 
 ---
 #### 📌 `팀 그라운드 룰`
