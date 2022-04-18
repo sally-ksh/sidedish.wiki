@@ -12,6 +12,30 @@
 2. 6시 퇴근시간 지키기.
 3. 회의는 필요할때 유연하게 진행
 4. 오후 5:30 에 모여서 각 팀 별 진행사항 파악, 공유시간 가지기.
+
+#### 📚 `Git Branch 전략`
+1. **main**(기준) 역할은 `team-14` 브랜치이다.
+2. **main** 에서 개발할 브랜치인 `develop` 을 생성한다. 
+    - PR 용으로 사용하는 FE, BE develop 브랜치가 있다
+    - 개발자들은 이 브랜치를 베이스로 개발한다
+    - 예) BE 는 `develop-BE` 를 베이스로 기능개발 브랜치를 딴다.
+
+1. 개발할 기능이 생기면 **issue** 를 작성한다
+    **issue convention** 참고
+2. 생성된 issue 고유번호로 feature 를 생성한다
+    예) issue 고유번호가 #1 인 경우 `feature-1`
+
+```text
+main
+ ㄴ develop
+     ㄴ develop-BE
+         ㄴ feature-1
+         ㄴ feature-2
+
+     ㄴ develop-FE
+         ㄴ feature-1
+         ㄴ feature-2
+```
 ---
 #### 📚 `Issue 컨벤션`
 ```text
@@ -25,7 +49,6 @@
 [ ] 작업2
 [ ] 작업3
 ```
-
 #### 📚 `Commit 컨벤션`
 - `feat`: 새로운 기능을 추가할 경우
 - `fix`: 버그를 고친 경우
