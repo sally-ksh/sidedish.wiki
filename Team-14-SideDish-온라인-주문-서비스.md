@@ -6,6 +6,11 @@
 | FE | 옐로우 | sangbeomheo | INFP |
 |  | Jamie | mina-gwak | ISFJ |
 
+
+---
+
+[팀별 일정 공유표](https://docs.google.com/presentation/d/1TldOx7uXfZGjRzDtaXrcWvS8JRQyYwl3OTWYIrAuxYc/edit?usp=sharing)
+
 ---
 #### 📌 `팀 그라운드 룰`
 1. 데일리 스크럼 시간에 두 마디 이상 꼭 말하기.
