@@ -1,5 +1,6 @@
 [postman url](https://cbdb48fb-e2a8-40f3-9ffd-83efce75f54f.mock.pstmn.io/api/sidedish?more=false&category-id=1)
 
+[swagger 실행 url](http://localhost:8080/swagger-ui/index.html) 
 
 | URL                                            | 기능                    |
 |------------------------------------------------|-----------------------|
