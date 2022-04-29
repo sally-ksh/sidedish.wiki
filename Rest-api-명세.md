@@ -1,4 +1,6 @@
 [postman url](https://cbdb48fb-e2a8-40f3-9ffd-83efce75f54f.mock.pstmn.io/api/sidedish?more=false&category-id=1)
+[postman 메뉴 상세보기 mock server](https://d28c5ebc-e7fe-421b-be17-693bb8be4942.mock.pstmn.io/api/sidedish/menu/1)
+
 
 [swagger 실행 url](http://localhost:8080/swagger-ui/index.html) 
 
