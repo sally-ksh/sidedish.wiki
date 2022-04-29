@@ -3,6 +3,8 @@
 
 [postman 메뉴 상세보기 mock server](https://d28c5ebc-e7fe-421b-be17-693bb8be4942.mock.pstmn.io/api/sidedish/menu/1)
 
+[메뉴 상세보기 하단, 
+
 
 [swagger 실행 url](http://localhost:8080/swagger-ui/index.html) 
 
